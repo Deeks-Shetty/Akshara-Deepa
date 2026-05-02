@@ -1,0 +1,12 @@
+{
+  "name": "Akshara-Deepa",
+  "description": "AI-Powered Self-Study Companion for SSLC Students. Tracking mastery, quizzes, and visual progress analytics for Science, Mathematics, and Social Studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Offline-first learning",
+    "Interactive SSLC Syllabus tracker",
+    "Timed Quiz Engine with feedback",
+    "Strength Map (Radar chart) visualization",
+    "Daily goal tracking and streak management"
+  ]
+}

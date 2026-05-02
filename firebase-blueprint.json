@@ -1,0 +1,42 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Stores user education data and progress.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "dailyGoal": { "type": "number" },
+        "dailyGoalProgress": { "type": "number" },
+        "streak": { "type": "number" },
+        "lastActive": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email"]
+    },
+    "SubjectProgress": {
+      "title": "Subject Progress",
+      "description": "Progress mapping for a specific subject.",
+      "type": "object",
+      "properties": {
+        "subjectType": { "type": "string" },
+        "color": { "type": "string" },
+        "chapters": { "type": "array" }
+      }
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Root user document"
+    },
+    "users/{userId}/subjects/{subjectId}": {
+      "schema": "SubjectProgress",
+      "description": "Individual subject progress tracking"
+    }
+  }
+}
